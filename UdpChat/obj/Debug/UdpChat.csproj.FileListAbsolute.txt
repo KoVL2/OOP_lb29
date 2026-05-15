@@ -1,0 +1,11 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\bin\Debug\UdpChat.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\bin\Debug\UdpChat.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\bin\Debug\UdpChat.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.Form1.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб29\UdpChat\UdpChat\obj\Debug\UdpChat.exe.config
